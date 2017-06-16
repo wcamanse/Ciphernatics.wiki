@@ -6,7 +6,7 @@ Owen (the Open Web Interface for .NET) is an open source specification describin
 
 ### **Usage**
 
-Ciphernatics demonstrate OWIN/Katana middleware components hosting the web API interface.
+Ciphernatics demonstrate OWIN/Katana middleware components hosting.
 
 ### **Demo**
 
